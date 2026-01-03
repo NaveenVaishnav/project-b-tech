@@ -1,38 +1,266 @@
-.App {
+/* ============================= */
+/* THEME VARIABLES */
+/* ============================= */
+:root {
+  --bg: #f1f3f6;
+  --card: #ffffff;
+  --text: #111;
+  --muted: #777;
+  --primary: #2874f0;
+  --primary-dark: #1b4fc3;
+  --danger: #ff3b3b;
+}
+
+body.dark {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #f5f5f5;
+  --muted: #aaa;
+  --primary: #4c8cff;
+  --primary-dark: #2b6cff;
+  --danger: #ff6b6b;
+}
+
+/* ============================= */
+/* GLOBAL */
+/* ============================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* ============================= */
+/* LAYOUT */
+/* ============================= */
+.container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 30px;
+}
+
+.title {
   text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 600;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* ============================= */
+/* NAVBAR */
+/* ============================= */
+.navbar {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  padding: 16px 30px;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+.nav-cart {
+  cursor: pointer;
+}
+
+.nav-cart span {
+  background: red;
+  padding: 4px 8px;
+  border-radius: 50%;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+/* ============================= */
+/* PRODUCTS */
+/* ============================= */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px,1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,.1);
+  transition: transform .3s, box-shadow .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,.2);
+}
+
+.card img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+}
+
+.price {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff9f00, #fb641b);
+  color: white;
+  transition: transform .2s;
+}
+
+.add-btn:hover {
+  transform: scale(1.04);
+}
+
+/* ============================= */
+/* PAGINATION */
+/* ============================= */
+.pagination {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--primary);
+  background: var(--card);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.page-btn.active,
+.page-btn:hover {
+  background: var(--primary);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* ============================= */
+/* CART SIDEBAR */
+/* ============================= */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  z-index: 998;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 340px;
+  height: 100vh;
+  background: var(--card);
+  padding: 20px;
+  z-index: 999;
+  box-shadow: -6px 0 30px rgba(0,0,0,.25);
+  display: flex;
+  flex-direction: column;
+  animation: slideIn .3s ease;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.qty {
+  display: flex;
+  gap: 8px;
+}
+
+.qty button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.clear-cart-btn {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--danger);
+  color: white;
+  cursor: pointer;
+}
+
+.checkout-btn {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg,var(--primary),var(--primary-dark));
+  color: white;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .products {
+    grid-template-columns: repeat(auto-fill, minmax(160px,1fr));
   }
+
+  .cart-sidebar {
+    width: 100%;
+  }
+}
+.checkout-thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: white;
 }

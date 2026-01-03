@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Kindle E-Reader",
+    "price": 9999,
+    "category": "Electronics",
+    "image": "https://www.jiomart.com/images/product/original/491894248/amazon-kindle-all-new-15-24-cm-6-inch-e-reader-8-gb-black-amznlf1032-digital-o491894248-p590035657-1-202009260218.jpeg?im=Resize=(1000,1000)"
+  },
+  {
+    "id": 2,
+    "name": "Apple iPhone",
+    "price": 69999,
+    "category": "Electronics",
+    "image": "https://inventstore.in/wp-content/uploads/2024/07/63.webp"
+  },
+  {
+    "id": 3,
+    "name": "Gift Card",
+    "price": 2000,
+    "category": "Accessories",
+    "image": "https://coffeeworkz.com/cdn/shop/products/CoffeeWorkz_Gift_Card_Perfect_Gift_for_Coffee_Lovers.jpg?v=1744460152"
+  },
+  {
+    "id": 4,
+    "name": "Steel Water Bottle",
+    "price": 499,
+    "category": "Home",
+    "image": "https://atlasware.in/cdn/shop/products/Weblist_3_1200x.jpg?v=1646465437"
+  },
+  {
+    "id": 5,
+    "name": "Android Tablet",
+    "price": 24999,
+    "category": "Electronics",
+    "image": "https://lh3.googleusercontent.com/0gO32VAewA-HV6nZmYHVpNyOvgGMzeMkPkc092CgkjMogWKhVtZNjs9WQdzifvFOuSOVznsRd_zsz-ZkSh5_IZ3SI80p9IpPPE7OqC7lbd1yhVNVRg"
+  },
+  {
+    "id": 6,
+    "name": "Fire TV Stick",
+    "price": 3999,
+    "category": "Electronics",
+    "image": "https://www.dolby.com/siteassets/xf-products/set-top-box/fire-tv-stick/fire-tv-stick-4k-primary.png"
+  },
+  {
+    "id": 7,
+    "name": "Laptop",
+    "price": 59999,
+    "category": "Electronics",
+    "image": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/13-laptop-platinum-right-render-fy25:VP4-1260x795?fmt=png-alpha"
+  },
+  {
+    "id": 8,
+    "name": "LEGO Classic Set",
+    "price": 3499,
+    "category": "Toys",
+    "image": "https://bricksdirect.in/91289-large_default/lego-10696-medium-creative-brick-box.webp"
+  },
+  {
+    "id": 9,
+    "name": "Apple iPad",
+    "price": 44999,
+    "category": "Electronics",
+    "image": "https://quicktech.in/cdn/shop/files/1.jpg?v=1696065253&width=1445"
+  },
+  {
+    "id": 10,
+    "name": "Coffee Maker",
+    "price": 2999,
+    "category": "Home",
+    "image": "https://vader-prod.s3.amazonaws.com/1721863797-cuisinart-coffee-center-barista-bar-4-in-1-coffeemaker-wit-o.jpg"
+  },
+  {
+    "id": 11,
+    "name": "PlayStation 5",
+    "price": 49990,
+    "category": "Electronics",
+    "image": "https://gmedia.playstation.com/is/image/SIEPDC/ps5-product-thumbnail-01-en-14sep21?$facebook$"
+  },
+  {
+    "id": 12,
+    "name": "Men's Casual Shirt",
+    "price": 1499,
+    "category": "Fashion",
+    "image": "https://img.freepik.com/free-photo/shirt_1203-8194.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Women's Handbag",
+    "price": 2499,
+    "category": "Fashion",
+    "image": "https://pngimg.com/d/women_bag_PNG6417.png"
+  },
+  {
+    "id": 14,
+    "name": "Smart Fitness Band",
+    "price": 3999,
+    "category": "Electronics",
+    "image": "https://static.vecteezy.com/system/resources/previews/053/238/231/non_2x/a-fitness-tracker-device-isolated-on-a-transparent-background-free-png.png"
+  },
+  {
+    "id": 15,
+    "name": "Wireless Headphones",
+    "price": 4999,
+    "category": "Electronics",
+    "image": "https://avstore.in/cdn/shop/files/1.AVStore-Sonos-Ace-Front-Angled-View-Hero-Black.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Vacuum Cleaner",
+    "price": 7999,
+    "category": "Home",
+    "image": "https://media.tatacroma.com/Croma%20Assets/Small%20Appliances/Vacuum%20Cleaners/Images/302015_0_tqdoee.png"
+  },
+  {
+    "id": 17,
+    "name": "School Bag",
+    "price": 2499,
+    "category": "Accessories",
+    "image": "https://www.moonrockbags.ca/cdn/shop/files/MA502-24601_2.png"
+  },
+  {
+    "id": 18,
+    "name": "Crocs Footwear",
+    "price": 3499,
+    "category": "Fashion",
+    "image": "https://img.tatacliq.com/images/i2/437Wx649H/MP000000002001043_437Wx649H_20171215213917.jpeg"
+  },
+  {
+    "id": 19,
+    "name": "Bluetooth Speaker",
+    "price": 5999,
+    "category": "Electronics",
+    "image": "https://www.beatsbydre.com/content/dam/beats/web/product/speakers/beats-pill/pdp/product-carousel/black/black-01-beatspill.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Air Fryer",
+    "price": 8999,
+    "category": "Home",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/074/125/460/small/modern-air-fryer-kitchen-appliance-transparent-background-png.png"
+  }
+]
